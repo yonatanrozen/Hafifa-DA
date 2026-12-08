@@ -6,6 +6,6 @@ response = requests.get(URL, params={"latitude": GEDERA_LOC["latitude"], "longit
 data = response.json()
 current_temp = data["current_weather"]["temperature"]
 current_wind_speed = data["current_weather"]["windspeed"]
-print(f'''      This is the current weather report for Gedera, Israel:\n
-            The current temperature in Gedera is {current_temp}°C.\n    
+print(f'''      Daily Weather Report for Gedera:\n
+            The current temperature in is {current_temp}°C.\n    
             The current wind speed is {current_wind_speed} km/h.\n''')
