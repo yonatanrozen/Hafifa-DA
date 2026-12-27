@@ -15,3 +15,7 @@ google-auth-httplib2
 pyarrow
 
 opencv-python
+
+scikit-learn
+
+seaborn
