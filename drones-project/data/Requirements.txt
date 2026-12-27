@@ -12,10 +12,4 @@ google-auth-oauthlib
 
 google-auth-httplib2
 
-xml.etree.ElementTree
-
-zipfile
-
-io
-
 pyarrow
